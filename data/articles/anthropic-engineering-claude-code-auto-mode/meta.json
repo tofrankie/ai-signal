@@ -1,0 +1,60 @@
+{
+  "id": "anthropic-engineering-claude-code-auto-mode",
+  "schemaVersion": "article-meta.v1",
+  "source": {
+    "vendor": "Anthropic",
+    "channel": "Engineering",
+    "sourceType": "engineering_blog",
+    "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+    "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+    "titleOriginal": "Claude Code auto mode: a safer way to skip permissions \\ Anthropic",
+    "titleZh": "Claude Code auto mode: a safer way to skip permissions \\ Anthropic",
+    "fetchedAt": "2026-05-06T04:38:11.934Z",
+    "checksum": "895667bf7a1afb0367d94ba4"
+  },
+  "classification": {
+    "primaryTopic": "agent-workflow",
+    "secondaryTopics": [
+      "ai-coding",
+      "engineering"
+    ],
+    "contentType": "agent_workflow",
+    "audience": [
+      "developer",
+      "industry"
+    ],
+    "sourceNature": "engineering_note"
+  },
+  "scores": {
+    "importance": 8.4,
+    "developerValue": 9,
+    "industryValue": 7.2,
+    "workflowValue": 8,
+    "lifeValue": 3,
+    "novelty": 7.4,
+    "actionability": 8.2,
+    "evidenceLevel": "medium",
+    "marketingLevel": "low",
+    "recommendedDepth": "read"
+  },
+  "assets": {
+    "translationEnUsMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/translation.en-US.md",
+    "translationZhMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/translation.zh-CN.md",
+    "analysisEnUsMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/analysis.en-US.md",
+    "analysisZhMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/analysis.zh-CN.md",
+    "knowledgeCardZhJson": "articles/anthropic-engineering-claude-code-auto-mode/knowledge-card.zh-CN.json",
+    "metaJson": "articles/anthropic-engineering-claude-code-auto-mode/meta.json",
+    "sourceAsset": {
+      "locale": "en-US",
+      "path": "articles/anthropic-engineering-claude-code-auto-mode/translation.en-US.md"
+    }
+  },
+  "summary": {
+    "oneLineTakeawayZh": "auto mode 通过“注入探测 + 两阶段动作分类器”在减少权限打断的同时提升了比 --dangerously-skip-permissions 更安全的自动化，但在判断用户是否明确授权方面仍会漏放一部分高风险动作（真实过度积极场景 FNR 17%）。",
+    "oneLineTakeawayEn": "Auto mode adds an injection probe and a two-stage transcript classifier to cut permission fatigue and be safer than `--dangerously-skip-permissions`, but it still misses some unsafe overeager actions due to imperfect user-intent reading (17% FNR on real overeager actions)."
+  },
+  "quality": {
+    "passed": true,
+    "notes": []
+  }
+}

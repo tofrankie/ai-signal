@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "public-trend-index.v1",
+  "generatedAt": "2026-05-13T00:00:00.000Z",
+  "total": 4,
+  "items": [
+    {
+      "id": "agentic-coding-workflow",
+      "title": "Agentic Coding Workflow",
+      "currentJudgment": "AI coding 正从补全能力竞争转向长任务流程和验证机制竞争。",
+      "status": "accelerating",
+      "topics": [
+        "ai_coding",
+        "agent"
+      ],
+      "signalCount": 2,
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "detailPath": "trends/agentic-coding-workflow.json"
+    },
+    {
+      "id": "agentic-tool-use",
+      "title": "Agentic Tool Use",
+      "currentJudgment": "AI agent 能力正在从回答型体验迁移到执行型体验。",
+      "status": "accelerating",
+      "topics": [
+        "model",
+        "agent"
+      ],
+      "signalCount": 2,
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "detailPath": "trends/agentic-tool-use.json"
+    },
+    {
+      "id": "agentic-coding-workflow",
+      "title": "Agentic Coding Workflow",
+      "currentJudgment": "AI coding 正从单点补全进入可控长任务和团队流程阶段。",
+      "status": "accelerating",
+      "topics": [
+        "ai_coding",
+        "agent"
+      ],
+      "signalCount": 2,
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "detailPath": "trends/agentic-coding-workflow.json"
+    },
+    {
+      "id": "agent-eval-infrastructure",
+      "title": "Agent Eval Infrastructure",
+      "currentJudgment": "Agent 生态正在补齐评测、执行和可观测基础设施。",
+      "status": "accelerating",
+      "topics": [
+        "eval",
+        "infra",
+        "agent"
+      ],
+      "signalCount": 2,
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "detailPath": "trends/agent-eval-infrastructure.json"
+    }
+  ]
+}

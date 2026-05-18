@@ -1,0 +1,40 @@
+{
+  "id": "agentic-coding-workflow",
+  "schemaVersion": "trend-cluster.v1",
+  "title": "Agentic Coding Workflow",
+  "currentJudgment": "AI coding 正从单点补全进入可控长任务和团队流程阶段。",
+  "status": "accelerating",
+  "topics": [
+    "ai_coding",
+    "agent"
+  ],
+  "signalIds": [
+    "anthropic-claude-code-workflow-2026-05-12",
+    "generated-anthropic-claude-code-2026-05-12"
+  ],
+  "timeline": [
+    {
+      "date": "2026-05-13",
+      "signalId": "anthropic-claude-code-workflow-2026-05-12",
+      "note": "Claude Code 的核心价值不只是生成代码，而是把长任务拆成可验证工程流程。"
+    },
+    {
+      "date": "2026-05-13",
+      "signalId": "generated-anthropic-claude-code-2026-05-12",
+      "note": "这条信号值得关注，因为它可能改变开发者完成长任务的方式。"
+    }
+  ],
+  "keyClaims": [
+    "可控长任务会成为 AI coding 工具的核心竞争点。",
+    "该信号可能影响未来几周的工具采用和产品设计判断。",
+    "Agent 能力的竞争正在从单次调用转向长期任务控制。"
+  ],
+  "openQuestions": [
+    "哪些场景能产生稳定收益",
+    "哪些证据还能进一步提高置信度"
+  ],
+  "relatedPlaybookIds": [
+    "claude-code-verification-loop"
+  ],
+  "updatedAt": "2026-05-13T00:00:00.000Z"
+}

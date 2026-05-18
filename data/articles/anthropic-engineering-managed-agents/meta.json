@@ -1,0 +1,60 @@
+{
+  "id": "anthropic-engineering-managed-agents",
+  "schemaVersion": "article-meta.v1",
+  "source": {
+    "vendor": "Anthropic",
+    "channel": "Engineering",
+    "sourceType": "engineering_blog",
+    "url": "https://www.anthropic.com/engineering/managed-agents",
+    "canonicalUrl": "https://www.anthropic.com/engineering/managed-agents",
+    "titleOriginal": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+    "titleZh": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+    "fetchedAt": "2026-05-06T04:36:36.513Z",
+    "checksum": "894165056881e94f15205dcd"
+  },
+  "classification": {
+    "primaryTopic": "agent-workflow",
+    "secondaryTopics": [
+      "ai-coding",
+      "engineering"
+    ],
+    "contentType": "agent_workflow",
+    "audience": [
+      "developer",
+      "industry"
+    ],
+    "sourceNature": "engineering_note"
+  },
+  "scores": {
+    "importance": 8.4,
+    "developerValue": 9,
+    "industryValue": 7.2,
+    "workflowValue": 8,
+    "lifeValue": 3,
+    "novelty": 7.4,
+    "actionability": 8.2,
+    "evidenceLevel": "medium",
+    "marketingLevel": "low",
+    "recommendedDepth": "read"
+  },
+  "assets": {
+    "translationEnUsMarkdown": "articles/anthropic-engineering-managed-agents/translation.en-US.md",
+    "translationZhMarkdown": "articles/anthropic-engineering-managed-agents/translation.zh-CN.md",
+    "analysisEnUsMarkdown": "articles/anthropic-engineering-managed-agents/analysis.en-US.md",
+    "analysisZhMarkdown": "articles/anthropic-engineering-managed-agents/analysis.zh-CN.md",
+    "knowledgeCardZhJson": "articles/anthropic-engineering-managed-agents/knowledge-card.zh-CN.json",
+    "metaJson": "articles/anthropic-engineering-managed-agents/meta.json",
+    "sourceAsset": {
+      "locale": "en-US",
+      "path": "articles/anthropic-engineering-managed-agents/translation.en-US.md"
+    }
+  },
+  "summary": {
+    "oneLineTakeawayZh": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+    "oneLineTakeawayEn": "Anthropic Engineering update highlights: Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic"
+  },
+  "quality": {
+    "passed": true,
+    "notes": []
+  }
+}

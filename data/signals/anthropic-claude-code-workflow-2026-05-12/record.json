@@ -1,0 +1,167 @@
+{
+  "id": "anthropic-claude-code-workflow-2026-05-12",
+  "schemaVersion": "signal-record.v1",
+  "title": "Claude Code 工作流继续向可控长任务演进",
+  "oneLineJudgment": "Claude Code 的核心价值不只是生成代码，而是把长任务拆成可验证工程流程。",
+  "action": "try_now",
+  "confidence": "high",
+  "topics": [
+    "ai_coding",
+    "agent"
+  ],
+  "audiences": [
+    "developer",
+    "engineering_leader",
+    "learner"
+  ],
+  "discoveredAt": "2026-05-13T00:00:00.000Z",
+  "updatedAt": "2026-05-13T00:00:00.000Z",
+  "evidence": [
+    {
+      "id": "ev-anthropic-claude-code-workflow",
+      "kind": "documentation",
+      "sourceId": "anthropic-engineering",
+      "sourceTier": "official_long_form",
+      "title": "Claude Code workflow note",
+      "url": "https://www.anthropic.com/engineering",
+      "canonicalUrl": "https://www.anthropic.com/engineering",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-05-12T00:00:00.000Z",
+      "fetchedAt": "2026-05-13T00:00:00.000Z",
+      "checksum": "chk_signal_claude_code",
+      "rawContentPath": "raw/anthropic/claude-code-workflow.md",
+      "summary": "Official engineering content about practical Claude Code workflow design.",
+      "supports": [
+        "bounded-execution",
+        "verification-loop"
+      ]
+    },
+    {
+      "id": "ev-anthropic-claude-code-auto-mode",
+      "kind": "documentation",
+      "sourceId": "anthropic-engineering",
+      "sourceTier": "official_long_form",
+      "title": "Claude Code auto mode",
+      "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+      "publisher": "Anthropic",
+      "publishedAt": "2026-05-12T00:00:00.000Z",
+      "fetchedAt": "2026-05-13T00:00:00.000Z",
+      "checksum": "895667bf7a1afb0367d94ba4",
+      "rawContentPath": "articles/anthropic-engineering-claude-code-auto-mode/translation.en-US.md",
+      "summary": "Official engineering content explaining Claude Code auto mode, permission fatigue, and safety classification.",
+      "supports": [
+        "bounded-execution",
+        "permission-safety",
+        "verification-loop"
+      ]
+    }
+  ],
+  "sourceFacts": [
+    "Anthropic 工程内容强调编码 agent 需要规划、执行和验证闭环。"
+  ],
+  "reasonableInferences": [
+    "可控长任务会成为 AI coding 工具的核心竞争点。"
+  ],
+  "platformAnalysis": [
+    "AI coding 的差异化会从补全速度转移到任务拆解、上下文管理和验证机制。"
+  ],
+  "perspectives": [
+    {
+      "kind": "engineering_expert",
+      "label": "开发专家",
+      "take": "团队应把 AI coding 规范写成流程，而不是只给开发者一个工具。",
+      "reasoning": "长任务失败通常不是模型不会写代码，而是上下文、权限、验证和回滚没有工程化。",
+      "implication": "AI coding 落地需要工程流程设计能力。",
+      "tryOrWatch": [
+        "建立 plan/execute/verify 模板",
+        "为 AI 修改增加测试和 review gate"
+      ],
+      "evidenceIds": [
+        "ev-anthropic-claude-code-workflow"
+      ]
+    },
+    {
+      "kind": "learner",
+      "label": "学习者",
+      "take": "学习 Claude Code 的重点是任务拆解和验证，而不是记命令。",
+      "reasoning": "工具界面会变化，但长任务控制方法可以迁移到其他 coding agents。",
+      "implication": "应沉淀一套自己的 agent coding playbook。",
+      "tryOrWatch": [
+        "复盘一次 AI 改码任务",
+        "记录失败原因并更新规则"
+      ],
+      "evidenceIds": [
+        "ev-anthropic-claude-code-workflow"
+      ]
+    }
+  ],
+  "adoption": {
+    "maturity": "available",
+    "targetAudiences": [
+      "developer",
+      "engineering_leader"
+    ],
+    "prerequisites": [
+      "已有测试命令",
+      "明确代码所有权",
+      "可回滚的 git 工作流"
+    ],
+    "firstExperiment": "选择一个中等复杂度重构任务，要求 agent 先产出计划再修改。",
+    "successCriteria": [
+      "测试通过",
+      "diff 可审查",
+      "任务拆解清晰"
+    ],
+    "failureSigns": [
+      "一次性修改过大",
+      "无法解释改动",
+      "测试缺失"
+    ],
+    "risks": [
+      "过度信任自动修改",
+      "缺少权限边界"
+    ],
+    "watchNext": [
+      "官方 Claude Code 更新",
+      "核心开发者工作流建议",
+      "社区规则模板"
+    ]
+  },
+  "insights": {
+    "productivity": [
+      "把常见维护任务转成 Claude Code playbook"
+    ],
+    "learning": [
+      "学习 context engineering、verification loop、agent handoff"
+    ],
+    "commercialSense": [
+      "团队 AI coding enablement 和 workflow consulting 有商业机会"
+    ],
+    "strategy": [
+      "AI coding 工具竞争会进入流程和组织层"
+    ],
+    "workflow": [
+      "标准化 plan/execute/verify/review 四阶段"
+    ]
+  },
+  "scores": {
+    "importance": 8.5,
+    "actionability": 9,
+    "novelty": 7,
+    "evidenceStrength": 8,
+    "commercialPotential": 7.5
+  },
+  "relatedTrendIds": [
+    "agentic-coding-workflow"
+  ],
+  "relatedPlaybookIds": [
+    "claude-code-verification-loop"
+  ],
+  "assets": {
+    "analysisMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/analysis.zh-CN.md",
+    "translationMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/translation.zh-CN.md",
+    "originalArchive": "articles/anthropic-engineering-claude-code-auto-mode/translation.en-US.md",
+    "articleMetaJson": "articles/anthropic-engineering-claude-code-auto-mode/meta.json"
+  }
+}

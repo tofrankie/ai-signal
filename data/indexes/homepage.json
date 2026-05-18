@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-05-06T05:34:48.389Z",
+  "dailyBriefZh": [
+    {
+      "id": "anthropic-engineering-claude-code-auto-mode",
+      "takeaway": "auto mode 通过“注入探测 + 两阶段动作分类器”在减少权限打断的同时提升了比 --dangerously-skip-permissions 更安全的自动化，但在判断用户是否明确授权方面仍会漏放一部分高风险动作（真实过度积极场景 FNR 17%）。"
+    },
+    {
+      "id": "anthropic-engineering-managed-agents",
+      "takeaway": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic"
+    },
+    {
+      "id": "anthropic-engineering-april-23-postmortem",
+      "takeaway": "来自 Anthropic Engineering 的更新强调：An update on recent Claude Code quality reports \\ Anthropic"
+    }
+  ],
+  "mustRead": [
+    "anthropic-engineering-claude-code-auto-mode",
+    "anthropic-engineering-managed-agents",
+    "anthropic-engineering-april-23-postmortem"
+  ],
+  "developerPicks": [
+    "anthropic-engineering-claude-code-auto-mode",
+    "anthropic-engineering-managed-agents",
+    "anthropic-engineering-april-23-postmortem"
+  ],
+  "industryWatch": [
+    "anthropic-engineering-claude-code-auto-mode",
+    "anthropic-engineering-managed-agents",
+    "anthropic-engineering-april-23-postmortem"
+  ],
+  "latest": [
+    "anthropic-engineering-claude-code-auto-mode",
+    "anthropic-engineering-managed-agents",
+    "anthropic-engineering-april-23-postmortem"
+  ]
+}

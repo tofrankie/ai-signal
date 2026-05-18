@@ -1,0 +1,40 @@
+{
+  "id": "agentic-tool-use",
+  "schemaVersion": "trend-cluster.v1",
+  "title": "Agentic Tool Use",
+  "currentJudgment": "AI agent 能力正在从回答型体验迁移到执行型体验。",
+  "status": "accelerating",
+  "topics": [
+    "model",
+    "agent"
+  ],
+  "signalIds": [
+    "openai-model-release-tool-use-2026-05-12",
+    "generated-openai-tool-use-2026-05-12"
+  ],
+  "timeline": [
+    {
+      "date": "2026-05-13",
+      "signalId": "openai-model-release-tool-use-2026-05-12",
+      "note": "这类模型更新值得关注，因为它会降低 agent 工作流的编排成本。"
+    },
+    {
+      "date": "2026-05-13",
+      "signalId": "generated-openai-tool-use-2026-05-12",
+      "note": "这条信号值得观察，因为它可能影响 AI 产品从回答走向执行。"
+    }
+  ],
+  "keyClaims": [
+    "更稳定的工具调用会降低 agent workflow 的 glue code 成本。",
+    "该信号可能影响未来几周的工具采用和产品设计判断。",
+    "Agent 能力的竞争正在从单次调用转向长期任务控制。"
+  ],
+  "openQuestions": [
+    "哪些场景能产生稳定收益",
+    "哪些证据还能进一步提高置信度"
+  ],
+  "relatedPlaybookIds": [
+    "pilot-agent-tool-use"
+  ],
+  "updatedAt": "2026-05-13T00:00:00.000Z"
+}

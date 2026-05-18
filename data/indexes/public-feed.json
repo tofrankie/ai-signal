@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "public-feed.v1",
+  "generatedAt": "2026-05-06T05:34:49.634Z",
+  "locale": "zh-CN",
+  "uiLanguage": "en-US",
+  "total": 3,
+  "items": [
+    {
+      "id": "anthropic-engineering-claude-code-auto-mode",
+      "titleOriginal": "Claude Code auto mode: a safer way to skip permissions \\ Anthropic",
+      "titleZh": "Claude Code auto mode: a safer way to skip permissions \\ Anthropic",
+      "vendor": "Anthropic",
+      "channel": "Engineering",
+      "fetchedAt": "2026-05-06T04:38:11.934Z",
+      "oneLineTakeawayZh": "auto mode 通过“注入探测 + 两阶段动作分类器”在减少权限打断的同时提升了比 --dangerously-skip-permissions 更安全的自动化，但在判断用户是否明确授权方面仍会漏放一部分高风险动作（真实过度积极场景 FNR 17%）。",
+      "topics": [
+        "agent-workflow",
+        "ai-coding",
+        "engineering"
+      ],
+      "scores": {
+        "importance": 8.4,
+        "developerValue": 9,
+        "industryValue": 7.2,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/translation.en-US.md",
+        "translationZhMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/anthropic-engineering-claude-code-auto-mode/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "anthropic-engineering-managed-agents",
+      "titleOriginal": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "titleZh": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "vendor": "Anthropic",
+      "channel": "Engineering",
+      "fetchedAt": "2026-05-06T04:36:36.513Z",
+      "oneLineTakeawayZh": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "topics": [
+        "agent-workflow",
+        "ai-coding",
+        "engineering"
+      ],
+      "scores": {
+        "importance": 8.4,
+        "developerValue": 9,
+        "industryValue": 7.2,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/anthropic-engineering-managed-agents/translation.en-US.md",
+        "translationZhMarkdown": "articles/anthropic-engineering-managed-agents/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/anthropic-engineering-managed-agents/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "anthropic-engineering-april-23-postmortem",
+      "titleOriginal": "An update on recent Claude Code quality reports \\ Anthropic",
+      "titleZh": "An update on recent Claude Code quality reports \\ Anthropic",
+      "vendor": "Anthropic",
+      "channel": "Engineering",
+      "fetchedAt": "2026-05-06T04:33:55.101Z",
+      "oneLineTakeawayZh": "来自 Anthropic Engineering 的更新强调：An update on recent Claude Code quality reports \\ Anthropic",
+      "topics": [
+        "agent-workflow",
+        "ai-coding",
+        "engineering"
+      ],
+      "scores": {
+        "importance": 8.4,
+        "developerValue": 9,
+        "industryValue": 7.2,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/anthropic-engineering-april-23-postmortem/translation.en-US.md",
+        "translationZhMarkdown": "articles/anthropic-engineering-april-23-postmortem/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/anthropic-engineering-april-23-postmortem/analysis.zh-CN.md"
+      }
+    }
+  ]
+}

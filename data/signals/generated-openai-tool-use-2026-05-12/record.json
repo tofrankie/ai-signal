@@ -1,0 +1,151 @@
+{
+  "id": "generated-openai-tool-use-2026-05-12",
+  "schemaVersion": "signal-record.v1",
+  "title": "OpenAI 工具调用能力释放新的 agent 试点机会",
+  "oneLineJudgment": "这条信号值得观察，因为它可能影响 AI 产品从回答走向执行。",
+  "action": "pilot",
+  "confidence": "medium",
+  "topics": [
+    "model",
+    "agent"
+  ],
+  "audiences": [
+    "developer",
+    "product_leader",
+    "learner"
+  ],
+  "discoveredAt": "2026-05-13T00:00:00.000Z",
+  "updatedAt": "2026-05-13T00:00:00.000Z",
+  "evidence": [
+    {
+      "id": "ev-generated-openai-tool-use",
+      "kind": "source_fact",
+      "sourceId": "openai-news",
+      "sourceTier": "official_long_form",
+      "title": "OpenAI tool use update",
+      "url": "https://openai.com/news/",
+      "canonicalUrl": "https://openai.com/news/",
+      "publisher": "OpenAI",
+      "publishedAt": "2026-05-12T00:00:00.000Z",
+      "fetchedAt": "2026-05-13T00:00:00.000Z",
+      "checksum": "4f72503486a42beb1e4c63945ffa95319cd398619d18d7112e1a252e6765d19b",
+      "rawContentPath": "raw/openai/tool-use.md",
+      "summary": "OpenAI released model updates that improve tool use reliability for agent workflows.",
+      "supports": [
+        "tool-use",
+        "agent-workflow"
+      ]
+    }
+  ],
+  "sourceFacts": [
+    "OpenAI released model updates that improve tool use reliability for agent workflows."
+  ],
+  "reasonableInferences": [
+    "该信号可能影响未来几周的工具采用和产品设计判断。",
+    "Agent 能力的竞争正在从单次调用转向长期任务控制。"
+  ],
+  "platformAnalysis": [
+    "平台价值来自把来源事实转化为判断、行动和证据链。"
+  ],
+  "perspectives": [
+    {
+      "kind": "senior_developer",
+      "label": "资深开发者",
+      "take": "先把能力放进可验证的小任务，不要直接迁移关键流程。",
+      "reasoning": "AI 工具的真实价值来自稳定完成任务，而不是单次演示成功。",
+      "implication": "适合设计 plan/execute/verify 的最小试点。",
+      "tryOrWatch": [
+        "选择低风险任务试点",
+        "记录失败率、人工接管次数和测试通过率"
+      ],
+      "evidenceIds": [
+        "ev-generated-openai-tool-use"
+      ]
+    },
+    {
+      "kind": "product_leader",
+      "label": "产品负责人",
+      "take": "产品机会会从提供回答转向完成任务。",
+      "reasoning": "当模型、工具和执行环境更稳定，用户会期待产品直接进入 action path。",
+      "implication": "应重新审视哪些功能可以从辅助入口升级成执行入口。",
+      "tryOrWatch": [
+        "盘点可执行场景",
+        "观察用户是否愿意授权工具执行"
+      ],
+      "evidenceIds": [
+        "ev-generated-openai-tool-use"
+      ]
+    },
+    {
+      "kind": "learner",
+      "label": "学习者",
+      "take": "把这条信号转成可复用概念和方法，比只收藏新闻更有价值。",
+      "reasoning": "AI 领域变化快，稳定收益来自抽象出可迁移的模式。",
+      "implication": "应沉淀关键词、概念图和实践笔记。",
+      "tryOrWatch": [
+        "记录 3 个关键词",
+        "补一篇官方 docs 或源码阅读"
+      ],
+      "evidenceIds": [
+        "ev-generated-openai-tool-use"
+      ]
+    }
+  ],
+  "adoption": {
+    "maturity": "pilot_ready",
+    "targetAudiences": [
+      "engineering_leader",
+      "product_leader"
+    ],
+    "prerequisites": [
+      "明确试点场景",
+      "可记录指标"
+    ],
+    "firstExperiment": "选择一个非关键场景验证收益和失败模式。",
+    "successCriteria": [
+      "任务完成率提升",
+      "失败可解释",
+      "人工接管可控"
+    ],
+    "failureSigns": [
+      "无法复现结果",
+      "缺少验证指标",
+      "失败后不可回滚"
+    ],
+    "risks": [
+      "被演示效果误导",
+      "过早进入关键流程",
+      "成本和稳定性未验证"
+    ],
+    "watchNext": [
+      "官方 docs 更新",
+      "真实用户案例",
+      "核心开发者后续解释"
+    ]
+  },
+  "insights": {
+    "productivity": [],
+    "learning": [
+      "沉淀相关概念、工具边界和实践模式"
+    ],
+    "commercialSense": [],
+    "strategy": [
+      "模型能力正向执行型产品迁移"
+    ],
+    "workflow": [
+      "标准化 plan、execute、verify、handoff"
+    ]
+  },
+  "scores": {
+    "importance": 7,
+    "actionability": 7,
+    "novelty": 7.5,
+    "evidenceStrength": 7,
+    "commercialPotential": 7
+  },
+  "relatedTrendIds": [
+    "agentic-tool-use"
+  ],
+  "relatedPlaybookIds": [],
+  "assets": {}
+}
