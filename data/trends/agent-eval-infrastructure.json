@@ -7,33 +7,65 @@
   "topics": [
     "eval",
     "infra",
-    "agent"
+    "agent",
+    "product",
+    "model"
   ],
   "signalIds": [
+    "generated-github-agent-eval-2026-05-12",
     "github-agent-benchmark-infra-2026-05-12",
-    "generated-github-agent-eval-2026-05-12"
+    "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "hugging-face-blog-the-open-agent-leaderboard",
+    "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching"
   ],
   "timeline": [
+    {
+      "date": "2026-05-13",
+      "signalId": "generated-github-agent-eval-2026-05-12",
+      "note": "这条信号说明 AI agent 生态正在补齐评测和执行基础设施。"
+    },
     {
       "date": "2026-05-13",
       "signalId": "github-agent-benchmark-infra-2026-05-12",
       "note": "AI agent 生态正在从 demo 竞争转向评测、执行环境和基础设施竞争。"
     },
     {
-      "date": "2026-05-13",
-      "signalId": "generated-github-agent-eval-2026-05-12",
-      "note": "这条信号说明 AI agent 生态正在补齐评测和执行基础设施。"
+      "date": "2026-05-18",
+      "signalId": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "note": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation"
+    },
+    {
+      "date": "2026-05-14",
+      "signalId": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+      "note": "来自 Hugging Face Blog 的更新强调：Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality"
+    },
+    {
+      "date": "2026-05-18",
+      "signalId": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+      "note": "来自 Hugging Face Blog 的更新强调：PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend"
+    },
+    {
+      "date": "2026-05-18",
+      "signalId": "hugging-face-blog-the-open-agent-leaderboard",
+      "note": "来自 Hugging Face Blog 的更新强调：The Open Agent Leaderboard"
+    },
+    {
+      "date": "2026-05-14",
+      "signalId": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+      "note": "来自 Hugging Face Blog 的更新强调：Unlocking asynchronicity in continuous batching"
     }
   ],
   "keyClaims": [
-    "Agent 生态正在补齐评测和运行基础设施，而不只是做应用 demo。",
     "该信号可能影响未来几周的工具采用和产品设计判断。",
-    "Agent 能力的竞争正在从单次调用转向长期任务控制。"
+    "Agent 能力的竞争正在从单次调用转向长期任务控制。",
+    "Agent 生态正在补齐评测和运行基础设施，而不只是做应用 demo。"
   ],
   "openQuestions": [
     "哪些场景能产生稳定收益",
     "哪些证据还能进一步提高置信度"
   ],
   "relatedPlaybookIds": [],
-  "updatedAt": "2026-05-13T00:00:00.000Z"
+  "updatedAt": "2026-05-18T20:27:20.408Z"
 }

@@ -1,0 +1,135 @@
+{
+  "id": "anthropic-engineering-managed-agents",
+  "schemaVersion": "signal-record.v1",
+  "title": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+  "oneLineJudgment": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+  "action": "try_now",
+  "confidence": "medium",
+  "topics": [
+    "product"
+  ],
+  "audiences": [
+    "product_leader",
+    "learner"
+  ],
+  "discoveredAt": "2026-05-06T04:36:36.513Z",
+  "updatedAt": "2026-05-06T04:36:36.513Z",
+  "evidence": [
+    {
+      "id": "ev-anthropic-engineering-managed-agents",
+      "kind": "source_fact",
+      "sourceId": "anthropic-engineering-managed",
+      "sourceTier": "official_long_form",
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "url": "https://www.anthropic.com/engineering/managed-agents",
+      "canonicalUrl": "https://www.anthropic.com/engineering/managed-agents",
+      "publisher": "Anthropic",
+      "fetchedAt": "2026-05-06T04:36:36.513Z",
+      "checksum": "894165056881e94f15205dcd7b96e7fc5e217930a30c5e963e64d3aa1b689845",
+      "rawContentPath": "articles/anthropic-engineering-managed-agents/translation.en-US.md",
+      "summary": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "supports": [
+        "agent_workflow",
+        "ai-coding",
+        "engineering"
+      ]
+    }
+  ],
+  "sourceFacts": [
+    "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic"
+  ],
+  "reasonableInferences": [
+    "该信号可能影响未来几周的工具采用和产品设计判断。"
+  ],
+  "platformAnalysis": [
+    "平台价值来自把来源事实转化为判断、行动和证据链。"
+  ],
+  "perspectives": [
+    {
+      "kind": "product_leader",
+      "label": "产品负责人",
+      "take": "产品机会会从提供回答转向完成任务。",
+      "reasoning": "当模型、工具和执行环境更稳定，用户会期待产品直接进入 action path。",
+      "implication": "应重新审视哪些功能可以从辅助入口升级成执行入口。",
+      "tryOrWatch": [
+        "盘点可执行场景",
+        "观察用户是否愿意授权工具执行"
+      ],
+      "evidenceIds": [
+        "ev-anthropic-engineering-managed-agents"
+      ]
+    },
+    {
+      "kind": "learner",
+      "label": "学习者",
+      "take": "把这条信号转成可复用概念和方法，比只收藏新闻更有价值。",
+      "reasoning": "AI 领域变化快，稳定收益来自抽象出可迁移的模式。",
+      "implication": "应沉淀关键词、概念图和实践笔记。",
+      "tryOrWatch": [
+        "记录 3 个关键词",
+        "补一篇官方 docs 或源码阅读"
+      ],
+      "evidenceIds": [
+        "ev-anthropic-engineering-managed-agents"
+      ]
+    }
+  ],
+  "adoption": {
+    "maturity": "watch_only",
+    "targetAudiences": [
+      "engineering_leader",
+      "product_leader"
+    ],
+    "prerequisites": [
+      "明确试点场景",
+      "可记录指标"
+    ],
+    "firstExperiment": "选择一个非关键场景验证收益和失败模式。",
+    "successCriteria": [
+      "任务完成率提升",
+      "失败可解释",
+      "人工接管可控"
+    ],
+    "failureSigns": [
+      "无法复现结果",
+      "缺少验证指标",
+      "失败后不可回滚"
+    ],
+    "risks": [
+      "被演示效果误导",
+      "过早进入关键流程",
+      "成本和稳定性未验证"
+    ],
+    "watchNext": [
+      "官方 docs 更新",
+      "真实用户案例",
+      "核心开发者后续解释"
+    ]
+  },
+  "insights": {
+    "productivity": [],
+    "learning": [
+      "沉淀相关概念、工具边界和实践模式"
+    ],
+    "commercialSense": [],
+    "strategy": [],
+    "workflow": []
+  },
+  "scores": {
+    "importance": 8.4,
+    "actionability": 8.2,
+    "novelty": 7.4,
+    "evidenceStrength": 6.5,
+    "commercialPotential": 7.2
+  },
+  "relatedTrendIds": [
+    "agentic-tool-use"
+  ],
+  "relatedPlaybookIds": [],
+  "assets": {
+    "analysisMarkdown": "articles/anthropic-engineering-managed-agents/analysis.zh-CN.md",
+    "translationMarkdown": "articles/anthropic-engineering-managed-agents/translation.zh-CN.md",
+    "originalArchive": "articles/anthropic-engineering-managed-agents/translation.en-US.md",
+    "articleMetaJson": "articles/anthropic-engineering-managed-agents/meta.json"
+  }
+}

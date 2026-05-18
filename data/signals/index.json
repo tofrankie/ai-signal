@@ -1,43 +1,197 @@
 {
   "schemaVersion": "public-signal-index.v1",
-  "generatedAt": "2026-05-13T00:00:00.000Z",
-  "total": 6,
+  "generatedAt": "2026-05-18T20:27:20.408Z",
+  "total": 13,
   "items": [
     {
-      "id": "openai-model-release-tool-use-2026-05-12",
-      "title": "OpenAI 发布更强的工具调用模型能力",
-      "oneLineJudgment": "这类模型更新值得关注，因为它会降低 agent 工作流的编排成本。",
-      "action": "pilot",
+      "id": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "title": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "action": "try_now",
       "confidence": "medium",
       "topics": [
+        "product",
         "model",
-        "agent"
+        "agent",
+        "infra"
       ],
       "audiences": [
         "developer",
         "engineering_leader",
-        "product_leader"
+        "product_leader",
+        "commercial_leader",
+        "learner"
       ],
-      "discoveredAt": "2026-05-13T00:00:00.000Z",
-      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "discoveredAt": "2026-05-18T16:00:21.000Z",
+      "updatedAt": "2026-05-18T19:21:20.750Z",
       "sourceTiers": [
         "official_long_form"
       ],
       "evidenceCount": 1,
       "scores": {
-        "importance": 8,
-        "actionability": 7,
-        "novelty": 6,
-        "evidenceStrength": 7,
-        "commercialPotential": 8
+        "importance": 7,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7
       },
-      "detailPath": "signals/openai-model-release-tool-use-2026-05-12/record.json",
+      "detailPath": "signals/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/record.json",
       "relatedTrendIds": [
-        "agentic-tool-use"
+        "agent-eval-infrastructure"
       ],
-      "relatedPlaybookIds": [
-        "pilot-agent-tool-use"
-      ]
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+      "title": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product",
+        "model",
+        "agent",
+        "infra"
+      ],
+      "audiences": [
+        "developer",
+        "engineering_leader",
+        "product_leader",
+        "commercial_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-18T15:12:46.000Z",
+      "updatedAt": "2026-05-18T19:21:20.750Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7
+      },
+      "detailPath": "signals/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/record.json",
+      "relatedTrendIds": [
+        "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "hugging-face-blog-the-open-agent-leaderboard",
+      "title": "The Open Agent Leaderboard",
+      "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：The Open Agent Leaderboard",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product",
+        "model",
+        "agent",
+        "infra"
+      ],
+      "audiences": [
+        "developer",
+        "engineering_leader",
+        "product_leader",
+        "commercial_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-18T14:12:58.000Z",
+      "updatedAt": "2026-05-18T19:21:20.750Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7
+      },
+      "detailPath": "signals/hugging-face-blog-the-open-agent-leaderboard/record.json",
+      "relatedTrendIds": [
+        "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+      "title": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product",
+        "model",
+        "agent",
+        "infra"
+      ],
+      "audiences": [
+        "developer",
+        "engineering_leader",
+        "product_leader",
+        "commercial_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-14T18:55:01.000Z",
+      "updatedAt": "2026-05-18T19:21:20.750Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7
+      },
+      "detailPath": "signals/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/record.json",
+      "relatedTrendIds": [
+        "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+      "title": "Unlocking asynchronicity in continuous batching",
+      "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：Unlocking asynchronicity in continuous batching",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product",
+        "model",
+        "agent",
+        "infra"
+      ],
+      "audiences": [
+        "developer",
+        "engineering_leader",
+        "product_leader",
+        "commercial_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-14T00:00:00.000Z",
+      "updatedAt": "2026-05-18T19:21:20.750Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7
+      },
+      "detailPath": "signals/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/record.json",
+      "relatedTrendIds": [
+        "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
     },
     {
       "id": "anthropic-claude-code-workflow-2026-05-12",
@@ -74,75 +228,6 @@
       "relatedPlaybookIds": [
         "claude-code-verification-loop"
       ]
-    },
-    {
-      "id": "github-agent-benchmark-infra-2026-05-12",
-      "title": "GitHub 上 agent benchmark 与执行基础设施升温",
-      "oneLineJudgment": "AI agent 生态正在从 demo 竞争转向评测、执行环境和基础设施竞争。",
-      "action": "watch",
-      "confidence": "medium",
-      "topics": [
-        "eval",
-        "infra",
-        "agent"
-      ],
-      "audiences": [
-        "engineering_leader",
-        "researcher",
-        "commercial_leader"
-      ],
-      "discoveredAt": "2026-05-13T00:00:00.000Z",
-      "updatedAt": "2026-05-13T00:00:00.000Z",
-      "sourceTiers": [
-        "github_ecosystem"
-      ],
-      "evidenceCount": 1,
-      "scores": {
-        "importance": 7.5,
-        "actionability": 5,
-        "novelty": 7.5,
-        "evidenceStrength": 6,
-        "commercialPotential": 8
-      },
-      "detailPath": "signals/github-agent-benchmark-infra-2026-05-12/record.json",
-      "relatedTrendIds": [
-        "agent-eval-infrastructure"
-      ],
-      "relatedPlaybookIds": []
-    },
-    {
-      "id": "generated-openai-tool-use-2026-05-12",
-      "title": "OpenAI 工具调用能力释放新的 agent 试点机会",
-      "oneLineJudgment": "这条信号值得观察，因为它可能影响 AI 产品从回答走向执行。",
-      "action": "pilot",
-      "confidence": "medium",
-      "topics": [
-        "model",
-        "agent"
-      ],
-      "audiences": [
-        "developer",
-        "product_leader",
-        "learner"
-      ],
-      "discoveredAt": "2026-05-13T00:00:00.000Z",
-      "updatedAt": "2026-05-13T00:00:00.000Z",
-      "sourceTiers": [
-        "official_long_form"
-      ],
-      "evidenceCount": 1,
-      "scores": {
-        "importance": 7,
-        "actionability": 7,
-        "novelty": 7.5,
-        "evidenceStrength": 7,
-        "commercialPotential": 7
-      },
-      "detailPath": "signals/generated-openai-tool-use-2026-05-12/record.json",
-      "relatedTrendIds": [
-        "agentic-tool-use"
-      ],
-      "relatedPlaybookIds": []
     },
     {
       "id": "generated-anthropic-claude-code-2026-05-12",
@@ -215,6 +300,175 @@
       "detailPath": "signals/generated-github-agent-eval-2026-05-12/record.json",
       "relatedTrendIds": [
         "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "generated-openai-tool-use-2026-05-12",
+      "title": "OpenAI 工具调用能力释放新的 agent 试点机会",
+      "oneLineJudgment": "这条信号值得观察，因为它可能影响 AI 产品从回答走向执行。",
+      "action": "pilot",
+      "confidence": "medium",
+      "topics": [
+        "model",
+        "agent"
+      ],
+      "audiences": [
+        "developer",
+        "product_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-13T00:00:00.000Z",
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7,
+        "actionability": 7,
+        "novelty": 7.5,
+        "evidenceStrength": 7,
+        "commercialPotential": 7
+      },
+      "detailPath": "signals/generated-openai-tool-use-2026-05-12/record.json",
+      "relatedTrendIds": [
+        "agentic-tool-use"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "github-agent-benchmark-infra-2026-05-12",
+      "title": "GitHub 上 agent benchmark 与执行基础设施升温",
+      "oneLineJudgment": "AI agent 生态正在从 demo 竞争转向评测、执行环境和基础设施竞争。",
+      "action": "watch",
+      "confidence": "medium",
+      "topics": [
+        "eval",
+        "infra",
+        "agent"
+      ],
+      "audiences": [
+        "engineering_leader",
+        "researcher",
+        "commercial_leader"
+      ],
+      "discoveredAt": "2026-05-13T00:00:00.000Z",
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "sourceTiers": [
+        "github_ecosystem"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 7.5,
+        "actionability": 5,
+        "novelty": 7.5,
+        "evidenceStrength": 6,
+        "commercialPotential": 8
+      },
+      "detailPath": "signals/github-agent-benchmark-infra-2026-05-12/record.json",
+      "relatedTrendIds": [
+        "agent-eval-infrastructure"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "openai-model-release-tool-use-2026-05-12",
+      "title": "OpenAI 发布更强的工具调用模型能力",
+      "oneLineJudgment": "这类模型更新值得关注，因为它会降低 agent 工作流的编排成本。",
+      "action": "pilot",
+      "confidence": "medium",
+      "topics": [
+        "model",
+        "agent"
+      ],
+      "audiences": [
+        "developer",
+        "engineering_leader",
+        "product_leader"
+      ],
+      "discoveredAt": "2026-05-13T00:00:00.000Z",
+      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 8,
+        "actionability": 7,
+        "novelty": 6,
+        "evidenceStrength": 7,
+        "commercialPotential": 8
+      },
+      "detailPath": "signals/openai-model-release-tool-use-2026-05-12/record.json",
+      "relatedTrendIds": [
+        "agentic-tool-use"
+      ],
+      "relatedPlaybookIds": [
+        "pilot-agent-tool-use"
+      ]
+    },
+    {
+      "id": "anthropic-engineering-managed-agents",
+      "title": "Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "oneLineJudgment": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product"
+      ],
+      "audiences": [
+        "product_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-06T04:36:36.513Z",
+      "updatedAt": "2026-05-06T04:36:36.513Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 8.4,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7.2
+      },
+      "detailPath": "signals/anthropic-engineering-managed-agents/record.json",
+      "relatedTrendIds": [
+        "agentic-tool-use"
+      ],
+      "relatedPlaybookIds": []
+    },
+    {
+      "id": "anthropic-engineering-april-23-postmortem",
+      "title": "An update on recent Claude Code quality reports \\ Anthropic",
+      "oneLineJudgment": "来自 Anthropic Engineering 的更新强调：An update on recent Claude Code quality reports \\ Anthropic",
+      "action": "try_now",
+      "confidence": "medium",
+      "topics": [
+        "product"
+      ],
+      "audiences": [
+        "product_leader",
+        "learner"
+      ],
+      "discoveredAt": "2026-05-06T04:33:55.101Z",
+      "updatedAt": "2026-05-06T04:33:55.101Z",
+      "sourceTiers": [
+        "official_long_form"
+      ],
+      "evidenceCount": 1,
+      "scores": {
+        "importance": 8.4,
+        "actionability": 8.2,
+        "novelty": 7.4,
+        "evidenceStrength": 6.5,
+        "commercialPotential": 7.2
+      },
+      "detailPath": "signals/anthropic-engineering-april-23-postmortem/record.json",
+      "relatedTrendIds": [
+        "agentic-tool-use"
       ],
       "relatedPlaybookIds": []
     }

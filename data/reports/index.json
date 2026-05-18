@@ -1,27 +1,8 @@
 {
   "schemaVersion": "public-report-index.v1",
-  "generatedAt": "2026-05-13T00:00:00.000Z",
+  "generatedAt": "2026-05-18T20:27:20.408Z",
   "total": 2,
   "items": [
-    {
-      "id": "daily-2026-05-13",
-      "period": "daily",
-      "title": "AI Signal Daily Brief 2026-05-13",
-      "summary": "今日重点是 agentic coding、工具调用和 agent eval 基础设施。",
-      "generatedAt": "2026-05-13T00:00:00.000Z",
-      "signalIds": [
-        "openai-model-release-tool-use-2026-05-12",
-        "anthropic-claude-code-workflow-2026-05-12",
-        "github-agent-benchmark-infra-2026-05-12"
-      ],
-      "trendIds": [
-        "agentic-coding-workflow"
-      ],
-      "playbookIds": [
-        "claude-code-verification-loop"
-      ],
-      "detailPath": "reports/daily/daily-2026-05-13.json"
-    },
     {
       "id": "daily-2026-05-13",
       "period": "daily",
@@ -47,6 +28,37 @@
         "ai-coding-verification-loop"
       ],
       "detailPath": "reports/daily/daily-2026-05-13.json"
+    },
+    {
+      "id": "daily-2026-05-18",
+      "period": "daily",
+      "title": "AI Signal Daily Brief 2026-05-18",
+      "summary": "今日生成 13 条信号，其中 9 条可立即尝试，3 条适合试点，1 条建议观察。",
+      "generatedAt": "2026-05-18T20:27:20.408Z",
+      "signalIds": [
+        "anthropic-claude-code-workflow-2026-05-12",
+        "anthropic-engineering-april-23-postmortem",
+        "anthropic-engineering-managed-agents",
+        "generated-anthropic-claude-code-2026-05-12",
+        "generated-github-agent-eval-2026-05-12",
+        "generated-openai-tool-use-2026-05-12",
+        "github-agent-benchmark-infra-2026-05-12",
+        "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+        "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+        "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+        "hugging-face-blog-the-open-agent-leaderboard",
+        "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+        "openai-model-release-tool-use-2026-05-12"
+      ],
+      "trendIds": [
+        "agentic-coding-workflow",
+        "agentic-tool-use",
+        "agent-eval-infrastructure"
+      ],
+      "playbookIds": [
+        "ai-coding-verification-loop"
+      ],
+      "detailPath": "reports/daily/daily-2026-05-18.json"
     }
   ]
 }

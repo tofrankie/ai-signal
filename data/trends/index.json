@@ -1,33 +1,23 @@
 {
   "schemaVersion": "public-trend-index.v1",
-  "generatedAt": "2026-05-13T00:00:00.000Z",
-  "total": 4,
+  "generatedAt": "2026-05-18T20:27:20.408Z",
+  "total": 3,
   "items": [
     {
-      "id": "agentic-coding-workflow",
-      "title": "Agentic Coding Workflow",
-      "currentJudgment": "AI coding 正从补全能力竞争转向长任务流程和验证机制竞争。",
+      "id": "agent-eval-infrastructure",
+      "title": "Agent Eval Infrastructure",
+      "currentJudgment": "Agent 生态正在补齐评测、执行和可观测基础设施。",
       "status": "accelerating",
       "topics": [
-        "ai_coding",
-        "agent"
+        "eval",
+        "infra",
+        "agent",
+        "product",
+        "model"
       ],
-      "signalCount": 2,
-      "updatedAt": "2026-05-13T00:00:00.000Z",
-      "detailPath": "trends/agentic-coding-workflow.json"
-    },
-    {
-      "id": "agentic-tool-use",
-      "title": "Agentic Tool Use",
-      "currentJudgment": "AI agent 能力正在从回答型体验迁移到执行型体验。",
-      "status": "accelerating",
-      "topics": [
-        "model",
-        "agent"
-      ],
-      "signalCount": 2,
-      "updatedAt": "2026-05-13T00:00:00.000Z",
-      "detailPath": "trends/agentic-tool-use.json"
+      "signalCount": 7,
+      "updatedAt": "2026-05-18T20:27:20.408Z",
+      "detailPath": "trends/agent-eval-infrastructure.json"
     },
     {
       "id": "agentic-coding-workflow",
@@ -39,22 +29,22 @@
         "agent"
       ],
       "signalCount": 2,
-      "updatedAt": "2026-05-13T00:00:00.000Z",
+      "updatedAt": "2026-05-18T20:27:20.408Z",
       "detailPath": "trends/agentic-coding-workflow.json"
     },
     {
-      "id": "agent-eval-infrastructure",
-      "title": "Agent Eval Infrastructure",
-      "currentJudgment": "Agent 生态正在补齐评测、执行和可观测基础设施。",
+      "id": "agentic-tool-use",
+      "title": "Agentic Tool Use",
+      "currentJudgment": "AI agent 能力正在从回答型体验迁移到执行型体验。",
       "status": "accelerating",
       "topics": [
-        "eval",
-        "infra",
+        "product",
+        "model",
         "agent"
       ],
-      "signalCount": 2,
-      "updatedAt": "2026-05-13T00:00:00.000Z",
-      "detailPath": "trends/agent-eval-infrastructure.json"
+      "signalCount": 4,
+      "updatedAt": "2026-05-18T20:27:20.408Z",
+      "detailPath": "trends/agentic-tool-use.json"
     }
   ]
 }

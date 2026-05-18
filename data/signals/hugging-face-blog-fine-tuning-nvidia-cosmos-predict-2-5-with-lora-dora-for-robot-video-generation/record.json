@@ -1,0 +1,193 @@
+{
+  "id": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+  "schemaVersion": "signal-record.v1",
+  "title": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+  "oneLineJudgment": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+  "action": "try_now",
+  "confidence": "medium",
+  "topics": [
+    "product",
+    "model",
+    "agent",
+    "infra"
+  ],
+  "audiences": [
+    "developer",
+    "engineering_leader",
+    "product_leader",
+    "commercial_leader",
+    "learner"
+  ],
+  "discoveredAt": "2026-05-18T16:00:21.000Z",
+  "updatedAt": "2026-05-18T19:21:20.750Z",
+  "evidence": [
+    {
+      "id": "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "kind": "source_fact",
+      "sourceId": "hugging-face-blog",
+      "sourceTier": "official_long_form",
+      "title": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "url": "https://huggingface.co/blog/nvidia/cosmos-fine-tuning-for-robot-video-generation",
+      "canonicalUrl": "https://huggingface.co/blog/nvidia/cosmos-fine-tuning-for-robot-video-generation",
+      "publisher": "Hugging Face",
+      "publishedAt": "2026-05-18T16:00:21.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "checksum": "7c243ec699f5a864909dfbfd0d83c6857cd03e517342b11a3197e5a364ba8f13",
+      "rawContentPath": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.en-US.md",
+      "summary": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "supports": [
+        "product_strategy",
+        "models",
+        "agents",
+        "ai-engineering"
+      ]
+    }
+  ],
+  "sourceFacts": [
+    "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation"
+  ],
+  "reasonableInferences": [
+    "该信号可能影响未来几周的工具采用和产品设计判断。",
+    "Agent 能力的竞争正在从单次调用转向长期任务控制。"
+  ],
+  "platformAnalysis": [
+    "平台价值来自把来源事实转化为判断、行动和证据链。"
+  ],
+  "perspectives": [
+    {
+      "kind": "senior_developer",
+      "label": "资深开发者",
+      "take": "先把能力放进可验证的小任务，不要直接迁移关键流程。",
+      "reasoning": "AI 工具的真实价值来自稳定完成任务，而不是单次演示成功。",
+      "implication": "适合设计 plan/execute/verify 的最小试点。",
+      "tryOrWatch": [
+        "选择低风险任务试点",
+        "记录失败率、人工接管次数和测试通过率"
+      ],
+      "evidenceIds": [
+        "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation"
+      ]
+    },
+    {
+      "kind": "engineering_expert",
+      "label": "开发专家",
+      "take": "这类信号应被转化为工程约束，而不是只作为工具新闻阅读。",
+      "reasoning": "团队落地 AI 能力时，关键问题通常是评测、权限、上下文、回滚和可观测性。",
+      "implication": "需要把实践沉淀成团队级 workflow 和检查清单。",
+      "tryOrWatch": [
+        "补齐验证命令",
+        "建立失败模式记录",
+        "明确权限边界"
+      ],
+      "evidenceIds": [
+        "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation"
+      ]
+    },
+    {
+      "kind": "product_leader",
+      "label": "产品负责人",
+      "take": "产品机会会从提供回答转向完成任务。",
+      "reasoning": "当模型、工具和执行环境更稳定，用户会期待产品直接进入 action path。",
+      "implication": "应重新审视哪些功能可以从辅助入口升级成执行入口。",
+      "tryOrWatch": [
+        "盘点可执行场景",
+        "观察用户是否愿意授权工具执行"
+      ],
+      "evidenceIds": [
+        "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation"
+      ]
+    },
+    {
+      "kind": "commercial_leader",
+      "label": "商业领导",
+      "take": "基础设施、评测和工作流产品会获得新的商业窗口。",
+      "reasoning": "企业采用 AI agent 前需要可信评测、成本控制和治理能力。",
+      "implication": "围绕 enablement、eval、observability、workflow consulting 的机会值得跟踪。",
+      "tryOrWatch": [
+        "关注企业采用案例",
+        "筛选具备预算方的场景"
+      ],
+      "evidenceIds": [
+        "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation"
+      ]
+    },
+    {
+      "kind": "learner",
+      "label": "学习者",
+      "take": "把这条信号转成可复用概念和方法，比只收藏新闻更有价值。",
+      "reasoning": "AI 领域变化快，稳定收益来自抽象出可迁移的模式。",
+      "implication": "应沉淀关键词、概念图和实践笔记。",
+      "tryOrWatch": [
+        "记录 3 个关键词",
+        "补一篇官方 docs 或源码阅读"
+      ],
+      "evidenceIds": [
+        "ev-hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation"
+      ]
+    }
+  ],
+  "adoption": {
+    "maturity": "pilot_ready",
+    "targetAudiences": [
+      "engineering_leader",
+      "product_leader"
+    ],
+    "prerequisites": [
+      "明确试点场景",
+      "可记录指标"
+    ],
+    "firstExperiment": "选择一个非关键场景验证收益和失败模式。",
+    "successCriteria": [
+      "任务完成率提升",
+      "失败可解释",
+      "人工接管可控"
+    ],
+    "failureSigns": [
+      "无法复现结果",
+      "缺少验证指标",
+      "失败后不可回滚"
+    ],
+    "risks": [
+      "被演示效果误导",
+      "过早进入关键流程",
+      "成本和稳定性未验证"
+    ],
+    "watchNext": [
+      "官方 docs 更新",
+      "真实用户案例",
+      "核心开发者后续解释"
+    ]
+  },
+  "insights": {
+    "productivity": [],
+    "learning": [
+      "沉淀相关概念、工具边界和实践模式"
+    ],
+    "commercialSense": [
+      "关注 eval、observability、workflow 服务机会"
+    ],
+    "strategy": [
+      "模型能力正向执行型产品迁移"
+    ],
+    "workflow": [
+      "标准化 plan、execute、verify、handoff"
+    ]
+  },
+  "scores": {
+    "importance": 7,
+    "actionability": 8.2,
+    "novelty": 7.4,
+    "evidenceStrength": 6.5,
+    "commercialPotential": 7
+  },
+  "relatedTrendIds": [
+    "agent-eval-infrastructure"
+  ],
+  "relatedPlaybookIds": [],
+  "assets": {
+    "analysisMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/analysis.zh-CN.md",
+    "translationMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.zh-CN.md",
+    "originalArchive": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.en-US.md",
+    "articleMetaJson": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/meta.json"
+  }
+}
