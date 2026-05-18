@@ -1,0 +1,62 @@
+{
+  "id": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+  "schemaVersion": "article-meta.v1",
+  "source": {
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "url": "https://huggingface.co/blog/continuous_async",
+    "canonicalUrl": "https://huggingface.co/blog/continuous_async",
+    "titleOriginal": "Unlocking asynchronicity in continuous batching",
+    "titleZh": "Unlocking asynchronicity in continuous batching",
+    "publishedAt": "2026-05-14T00:00:00.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "checksum": "5c6282a7ca14cab1888c7c10"
+  },
+  "classification": {
+    "primaryTopic": "open-source",
+    "secondaryTopics": [
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "contentType": "product_strategy",
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "sourceNature": "vendor_announcement"
+  },
+  "scores": {
+    "importance": 7,
+    "developerValue": 7,
+    "industryValue": 7,
+    "workflowValue": 8,
+    "lifeValue": 3,
+    "novelty": 7.4,
+    "actionability": 8.2,
+    "evidenceLevel": "medium",
+    "marketingLevel": "low",
+    "recommendedDepth": "read"
+  },
+  "assets": {
+    "translationEnUsMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.en-US.md",
+    "translationZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.zh-CN.md",
+    "analysisEnUsMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/analysis.en-US.md",
+    "analysisZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/analysis.zh-CN.md",
+    "knowledgeCardZhJson": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/knowledge-card.zh-CN.json",
+    "metaJson": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/meta.json",
+    "sourceAsset": {
+      "locale": "en-US",
+      "path": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.en-US.md"
+    }
+  },
+  "summary": {
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Unlocking asynchronicity in continuous batching",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: Unlocking asynchronicity in continuous batching"
+  },
+  "quality": {
+    "passed": true,
+    "notes": []
+  }
+}

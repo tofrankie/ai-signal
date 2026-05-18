@@ -1,5 +1,240 @@
 [
   {
+    "id": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "titleOriginal": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+    "titleZh": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+    "publishedAt": "2026-05-18T16:00:21.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+    "contentType": "product_strategy",
+    "topics": [
+      "open-source",
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "scores": {
+      "importance": 7,
+      "developerValue": 7,
+      "industryValue": 7,
+      "workflowValue": 8,
+      "lifeValue": 3,
+      "novelty": 7.4,
+      "actionability": 8.2,
+      "evidenceLevel": "medium",
+      "marketingLevel": "low",
+      "recommendedDepth": "read"
+    },
+    "paths": {
+      "translationEnUsMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.en-US.md",
+      "translationZhMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.zh-CN.md",
+      "analysisEnUsMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/analysis.en-US.md",
+      "analysisZhMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/analysis.zh-CN.md",
+      "knowledgeCardZhJson": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/knowledge-card.zh-CN.json",
+      "metaJson": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/meta.json",
+      "sourceAsset": {
+        "locale": "en-US",
+        "path": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.en-US.md"
+      }
+    }
+  },
+  {
+    "id": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "titleOriginal": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+    "titleZh": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+    "publishedAt": "2026-05-18T15:12:46.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+    "contentType": "product_strategy",
+    "topics": [
+      "open-source",
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "scores": {
+      "importance": 7,
+      "developerValue": 7,
+      "industryValue": 7,
+      "workflowValue": 8,
+      "lifeValue": 3,
+      "novelty": 7.4,
+      "actionability": 8.2,
+      "evidenceLevel": "medium",
+      "marketingLevel": "low",
+      "recommendedDepth": "read"
+    },
+    "paths": {
+      "translationEnUsMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/translation.en-US.md",
+      "translationZhMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/translation.zh-CN.md",
+      "analysisEnUsMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/analysis.en-US.md",
+      "analysisZhMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/analysis.zh-CN.md",
+      "knowledgeCardZhJson": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/knowledge-card.zh-CN.json",
+      "metaJson": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/meta.json",
+      "sourceAsset": {
+        "locale": "en-US",
+        "path": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/translation.en-US.md"
+      }
+    }
+  },
+  {
+    "id": "hugging-face-blog-the-open-agent-leaderboard",
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "titleOriginal": "The Open Agent Leaderboard",
+    "titleZh": "The Open Agent Leaderboard",
+    "publishedAt": "2026-05-18T14:12:58.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：The Open Agent Leaderboard",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: The Open Agent Leaderboard",
+    "contentType": "product_strategy",
+    "topics": [
+      "open-source",
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "scores": {
+      "importance": 7,
+      "developerValue": 7,
+      "industryValue": 7,
+      "workflowValue": 8,
+      "lifeValue": 3,
+      "novelty": 7.4,
+      "actionability": 8.2,
+      "evidenceLevel": "medium",
+      "marketingLevel": "low",
+      "recommendedDepth": "read"
+    },
+    "paths": {
+      "translationEnUsMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/translation.en-US.md",
+      "translationZhMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/translation.zh-CN.md",
+      "analysisEnUsMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/analysis.en-US.md",
+      "analysisZhMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/analysis.zh-CN.md",
+      "knowledgeCardZhJson": "articles/hugging-face-blog-the-open-agent-leaderboard/knowledge-card.zh-CN.json",
+      "metaJson": "articles/hugging-face-blog-the-open-agent-leaderboard/meta.json",
+      "sourceAsset": {
+        "locale": "en-US",
+        "path": "articles/hugging-face-blog-the-open-agent-leaderboard/translation.en-US.md"
+      }
+    }
+  },
+  {
+    "id": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "titleOriginal": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "titleZh": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "publishedAt": "2026-05-14T18:55:01.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "contentType": "product_strategy",
+    "topics": [
+      "open-source",
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "scores": {
+      "importance": 7,
+      "developerValue": 7,
+      "industryValue": 7,
+      "workflowValue": 8,
+      "lifeValue": 3,
+      "novelty": 7.4,
+      "actionability": 8.2,
+      "evidenceLevel": "medium",
+      "marketingLevel": "low",
+      "recommendedDepth": "read"
+    },
+    "paths": {
+      "translationEnUsMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.en-US.md",
+      "translationZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.zh-CN.md",
+      "analysisEnUsMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/analysis.en-US.md",
+      "analysisZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/analysis.zh-CN.md",
+      "knowledgeCardZhJson": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/knowledge-card.zh-CN.json",
+      "metaJson": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/meta.json",
+      "sourceAsset": {
+        "locale": "en-US",
+        "path": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.en-US.md"
+      }
+    }
+  },
+  {
+    "id": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "titleOriginal": "Unlocking asynchronicity in continuous batching",
+    "titleZh": "Unlocking asynchronicity in continuous batching",
+    "publishedAt": "2026-05-14T00:00:00.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Unlocking asynchronicity in continuous batching",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: Unlocking asynchronicity in continuous batching",
+    "contentType": "product_strategy",
+    "topics": [
+      "open-source",
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "scores": {
+      "importance": 7,
+      "developerValue": 7,
+      "industryValue": 7,
+      "workflowValue": 8,
+      "lifeValue": 3,
+      "novelty": 7.4,
+      "actionability": 8.2,
+      "evidenceLevel": "medium",
+      "marketingLevel": "low",
+      "recommendedDepth": "read"
+    },
+    "paths": {
+      "translationEnUsMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.en-US.md",
+      "translationZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.zh-CN.md",
+      "analysisEnUsMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/analysis.en-US.md",
+      "analysisZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/analysis.zh-CN.md",
+      "knowledgeCardZhJson": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/knowledge-card.zh-CN.json",
+      "metaJson": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/meta.json",
+      "sourceAsset": {
+        "locale": "en-US",
+        "path": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.en-US.md"
+      }
+    }
+  },
+  {
     "id": "anthropic-engineering-claude-code-auto-mode",
     "vendor": "Anthropic",
     "channel": "Engineering",

@@ -1,0 +1,22 @@
+{
+  "concepts": [
+    "blog",
+    "open-source",
+    "models",
+    "agents",
+    "ai-engineering"
+  ],
+  "claims": [
+    "Hugging Face 在 Blog 方向持续迭代",
+    "文章内容可用于更新团队 AI 实践规范"
+  ],
+  "actionItems": [
+    "复盘现有工作流是否覆盖该主题",
+    "整理可复制的实践并形成清单"
+  ],
+  "relatedTopics": [
+    "AI Signal",
+    "AI Workflow",
+    "Engineering Notes"
+  ]
+}

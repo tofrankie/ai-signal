@@ -1,35 +1,52 @@
 {
-  "generatedAt": "2026-05-06T05:34:48.389Z",
+  "generatedAt": "2026-05-18T19:48:22.453Z",
   "dailyBriefZh": [
     {
-      "id": "anthropic-engineering-claude-code-auto-mode",
-      "takeaway": "auto mode 通过“注入探测 + 两阶段动作分类器”在减少权限打断的同时提升了比 --dangerously-skip-permissions 更安全的自动化，但在判断用户是否明确授权方面仍会漏放一部分高风险动作（真实过度积极场景 FNR 17%）。"
+      "id": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "takeaway": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation"
     },
     {
-      "id": "anthropic-engineering-managed-agents",
-      "takeaway": "来自 Anthropic Engineering 的更新强调：Scaling Managed Agents: Decoupling the brain from the hands \\ Anthropic"
+      "id": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+      "takeaway": "来自 Hugging Face Blog 的更新强调：PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend"
     },
     {
-      "id": "anthropic-engineering-april-23-postmortem",
-      "takeaway": "来自 Anthropic Engineering 的更新强调：An update on recent Claude Code quality reports \\ Anthropic"
+      "id": "hugging-face-blog-the-open-agent-leaderboard",
+      "takeaway": "来自 Hugging Face Blog 的更新强调：The Open Agent Leaderboard"
     }
   ],
   "mustRead": [
-    "anthropic-engineering-claude-code-auto-mode",
-    "anthropic-engineering-managed-agents",
-    "anthropic-engineering-april-23-postmortem"
+    "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "hugging-face-blog-the-open-agent-leaderboard",
+    "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching"
   ],
   "developerPicks": [
+    "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "hugging-face-blog-the-open-agent-leaderboard",
+    "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
     "anthropic-engineering-claude-code-auto-mode",
     "anthropic-engineering-managed-agents",
     "anthropic-engineering-april-23-postmortem"
   ],
   "industryWatch": [
+    "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "hugging-face-blog-the-open-agent-leaderboard",
+    "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
     "anthropic-engineering-claude-code-auto-mode",
     "anthropic-engineering-managed-agents",
     "anthropic-engineering-april-23-postmortem"
   ],
   "latest": [
+    "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+    "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+    "hugging-face-blog-the-open-agent-leaderboard",
+    "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+    "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
     "anthropic-engineering-claude-code-auto-mode",
     "anthropic-engineering-managed-agents",
     "anthropic-engineering-april-23-postmortem"

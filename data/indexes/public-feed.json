@@ -1,10 +1,145 @@
 {
   "schemaVersion": "public-feed.v1",
-  "generatedAt": "2026-05-06T05:34:49.634Z",
+  "generatedAt": "2026-05-18T19:48:31.082Z",
   "locale": "zh-CN",
   "uiLanguage": "en-US",
-  "total": 3,
+  "total": 8,
   "items": [
+    {
+      "id": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "titleOriginal": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "titleZh": "Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "vendor": "Hugging Face",
+      "channel": "Blog",
+      "publishedAt": "2026-05-18T16:00:21.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Fine-Tuning NVIDIA Cosmos Predict 2.5 with LoRA/DoRA for Robot Video Generation",
+      "topics": [
+        "open-source",
+        "models",
+        "agents",
+        "ai-engineering"
+      ],
+      "scores": {
+        "importance": 7,
+        "developerValue": 7,
+        "industryValue": 7,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.en-US.md",
+        "translationZhMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+      "titleOriginal": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "titleZh": "PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "vendor": "Hugging Face",
+      "channel": "Blog",
+      "publishedAt": "2026-05-18T15:12:46.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：PaddleOCR 3.5: Running OCR and Document Parsing Tasks with a Transformers Backend",
+      "topics": [
+        "open-source",
+        "models",
+        "agents",
+        "ai-engineering"
+      ],
+      "scores": {
+        "importance": 7,
+        "developerValue": 7,
+        "industryValue": 7,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/translation.en-US.md",
+        "translationZhMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "hugging-face-blog-the-open-agent-leaderboard",
+      "titleOriginal": "The Open Agent Leaderboard",
+      "titleZh": "The Open Agent Leaderboard",
+      "vendor": "Hugging Face",
+      "channel": "Blog",
+      "publishedAt": "2026-05-18T14:12:58.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：The Open Agent Leaderboard",
+      "topics": [
+        "open-source",
+        "models",
+        "agents",
+        "ai-engineering"
+      ],
+      "scores": {
+        "importance": 7,
+        "developerValue": 7,
+        "industryValue": 7,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/translation.en-US.md",
+        "translationZhMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/hugging-face-blog-the-open-agent-leaderboard/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+      "titleOriginal": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "titleZh": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "vendor": "Hugging Face",
+      "channel": "Blog",
+      "publishedAt": "2026-05-14T18:55:01.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+      "topics": [
+        "open-source",
+        "models",
+        "agents",
+        "ai-engineering"
+      ],
+      "scores": {
+        "importance": 7,
+        "developerValue": 7,
+        "industryValue": 7,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.en-US.md",
+        "translationZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/analysis.zh-CN.md"
+      }
+    },
+    {
+      "id": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+      "titleOriginal": "Unlocking asynchronicity in continuous batching",
+      "titleZh": "Unlocking asynchronicity in continuous batching",
+      "vendor": "Hugging Face",
+      "channel": "Blog",
+      "publishedAt": "2026-05-14T00:00:00.000Z",
+      "fetchedAt": "2026-05-18T19:21:20.750Z",
+      "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Unlocking asynchronicity in continuous batching",
+      "topics": [
+        "open-source",
+        "models",
+        "agents",
+        "ai-engineering"
+      ],
+      "scores": {
+        "importance": 7,
+        "developerValue": 7,
+        "industryValue": 7,
+        "recommendedDepth": "read"
+      },
+      "links": {
+        "sourceMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.en-US.md",
+        "translationZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/translation.zh-CN.md",
+        "analysisZhMarkdown": "articles/hugging-face-blog-unlocking-asynchronicity-in-continuous-batching/analysis.zh-CN.md"
+      }
+    },
     {
       "id": "anthropic-engineering-claude-code-auto-mode",
       "titleOriginal": "Claude Code auto mode: a safer way to skip permissions \\ Anthropic",

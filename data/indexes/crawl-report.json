@@ -1,33 +1,177 @@
 {
   "schemaVersion": "report-history.v1",
-  "updatedAt": "2026-05-06T18:30:48.877Z",
+  "updatedAt": "2026-05-18T19:19:46.633Z",
   "latest": {
     "event": "crawl_summary",
-    "startedAt": "2026-05-06T18:30:48.841Z",
-    "finishedAt": "2026-05-06T18:30:48.876Z",
+    "startedAt": "2026-05-18T19:19:38.457Z",
+    "finishedAt": "2026-05-18T19:19:46.632Z",
     "source": "all",
     "limitPerSource": 5,
-    "discovered": 2,
-    "fetched": 0,
-    "skippedExisting": 2,
+    "discovered": 803,
+    "fetched": 5,
+    "skippedExisting": 21,
     "skippedSameChecksum": 0,
-    "enqueuedPending": 0,
+    "enqueuedPending": 5,
     "duplicateSamples": [
       {
         "reason": "existing",
         "sourceId": "anthropic-engineering",
-        "articleId": "anthropic-engineering-agent-workflow-example",
-        "url": "https://www.anthropic.com/engineering/agent-workflow-example",
-        "canonicalUrl": "https://www.anthropic.com/engineering/agent-workflow-example",
-        "pageKey": "agent-workflow-example"
+        "articleId": "anthropic-engineering-april-23-postmortem",
+        "url": "https://www.anthropic.com/engineering/april-23-postmortem",
+        "canonicalUrl": "https://www.anthropic.com/engineering/april-23-postmortem",
+        "pageKey": "april-23-postmortem"
       },
       {
         "reason": "existing",
-        "sourceId": "openai-news",
-        "articleId": "openai-news-example-model-update",
-        "url": "https://openai.com/news/example-model-update",
-        "canonicalUrl": "https://openai.com/news/example-model-update",
-        "pageKey": "example-model-update"
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-managed-agents",
+        "url": "https://www.anthropic.com/engineering/managed-agents",
+        "canonicalUrl": "https://www.anthropic.com/engineering/managed-agents",
+        "pageKey": "managed-agents"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-claude-code-auto-mode",
+        "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+        "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+        "pageKey": "claude-code-auto-mode"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-harness-design-long-running-apps",
+        "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "canonicalUrl": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+        "pageKey": "harness-design-long-running-apps"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-eval-awareness-browsecomp",
+        "url": "https://www.anthropic.com/engineering/eval-awareness-browsecomp",
+        "canonicalUrl": "https://www.anthropic.com/engineering/eval-awareness-browsecomp",
+        "pageKey": "eval-awareness-browsecomp"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-infrastructure-noise",
+        "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+        "canonicalUrl": "https://www.anthropic.com/engineering/infrastructure-noise",
+        "pageKey": "infrastructure-noise"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-building-c-compiler",
+        "url": "https://www.anthropic.com/engineering/building-c-compiler",
+        "canonicalUrl": "https://www.anthropic.com/engineering/building-c-compiler",
+        "pageKey": "building-c-compiler"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-AI-resistant-technical-evaluations",
+        "url": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
+        "canonicalUrl": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
+        "pageKey": "AI-resistant-technical-evaluations"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-demystifying-evals-for-ai-agents",
+        "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+        "canonicalUrl": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+        "pageKey": "demystifying-evals-for-ai-agents"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-effective-harnesses-for-long-running-agents",
+        "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+        "canonicalUrl": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+        "pageKey": "effective-harnesses-for-long-running-agents"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-advanced-tool-use",
+        "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+        "canonicalUrl": "https://www.anthropic.com/engineering/advanced-tool-use",
+        "pageKey": "advanced-tool-use"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-code-execution-with-mcp",
+        "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+        "canonicalUrl": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+        "pageKey": "code-execution-with-mcp"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-claude-code-sandboxing",
+        "url": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+        "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+        "pageKey": "claude-code-sandboxing"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-equipping-agents-for-the-real-world-with-agent-skills",
+        "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+        "canonicalUrl": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+        "pageKey": "equipping-agents-for-the-real-world-with-agent-skills"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-effective-context-engineering-for-ai-agents",
+        "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "canonicalUrl": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+        "pageKey": "effective-context-engineering-for-ai-agents"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-a-postmortem-of-three-recent-issues",
+        "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+        "canonicalUrl": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+        "pageKey": "a-postmortem-of-three-recent-issues"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-writing-tools-for-agents",
+        "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+        "canonicalUrl": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+        "pageKey": "writing-tools-for-agents"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-desktop-extensions",
+        "url": "https://www.anthropic.com/engineering/desktop-extensions",
+        "canonicalUrl": "https://www.anthropic.com/engineering/desktop-extensions",
+        "pageKey": "desktop-extensions"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-multi-agent-research-system",
+        "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+        "canonicalUrl": "https://www.anthropic.com/engineering/multi-agent-research-system",
+        "pageKey": "multi-agent-research-system"
+      },
+      {
+        "reason": "existing",
+        "sourceId": "anthropic-engineering",
+        "articleId": "anthropic-engineering-claude-code-best-practices",
+        "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+        "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-best-practices",
+        "pageKey": "claude-code-best-practices"
       }
     ]
   },
@@ -2250,6 +2394,180 @@
           "url": "https://openai.com/news/example-model-update",
           "canonicalUrl": "https://openai.com/news/example-model-update",
           "pageKey": "example-model-update"
+        }
+      ]
+    },
+    {
+      "event": "crawl_summary",
+      "startedAt": "2026-05-18T19:19:38.457Z",
+      "finishedAt": "2026-05-18T19:19:46.632Z",
+      "source": "all",
+      "limitPerSource": 5,
+      "discovered": 803,
+      "fetched": 5,
+      "skippedExisting": 21,
+      "skippedSameChecksum": 0,
+      "enqueuedPending": 5,
+      "duplicateSamples": [
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-april-23-postmortem",
+          "url": "https://www.anthropic.com/engineering/april-23-postmortem",
+          "canonicalUrl": "https://www.anthropic.com/engineering/april-23-postmortem",
+          "pageKey": "april-23-postmortem"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-managed-agents",
+          "url": "https://www.anthropic.com/engineering/managed-agents",
+          "canonicalUrl": "https://www.anthropic.com/engineering/managed-agents",
+          "pageKey": "managed-agents"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-claude-code-auto-mode",
+          "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+          "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-auto-mode",
+          "pageKey": "claude-code-auto-mode"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-harness-design-long-running-apps",
+          "url": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+          "canonicalUrl": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
+          "pageKey": "harness-design-long-running-apps"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-eval-awareness-browsecomp",
+          "url": "https://www.anthropic.com/engineering/eval-awareness-browsecomp",
+          "canonicalUrl": "https://www.anthropic.com/engineering/eval-awareness-browsecomp",
+          "pageKey": "eval-awareness-browsecomp"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-infrastructure-noise",
+          "url": "https://www.anthropic.com/engineering/infrastructure-noise",
+          "canonicalUrl": "https://www.anthropic.com/engineering/infrastructure-noise",
+          "pageKey": "infrastructure-noise"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-building-c-compiler",
+          "url": "https://www.anthropic.com/engineering/building-c-compiler",
+          "canonicalUrl": "https://www.anthropic.com/engineering/building-c-compiler",
+          "pageKey": "building-c-compiler"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-AI-resistant-technical-evaluations",
+          "url": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
+          "canonicalUrl": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
+          "pageKey": "AI-resistant-technical-evaluations"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-demystifying-evals-for-ai-agents",
+          "url": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+          "canonicalUrl": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
+          "pageKey": "demystifying-evals-for-ai-agents"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-effective-harnesses-for-long-running-agents",
+          "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+          "canonicalUrl": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+          "pageKey": "effective-harnesses-for-long-running-agents"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-advanced-tool-use",
+          "url": "https://www.anthropic.com/engineering/advanced-tool-use",
+          "canonicalUrl": "https://www.anthropic.com/engineering/advanced-tool-use",
+          "pageKey": "advanced-tool-use"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-code-execution-with-mcp",
+          "url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+          "canonicalUrl": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+          "pageKey": "code-execution-with-mcp"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-claude-code-sandboxing",
+          "url": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+          "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-sandboxing",
+          "pageKey": "claude-code-sandboxing"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-equipping-agents-for-the-real-world-with-agent-skills",
+          "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+          "canonicalUrl": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+          "pageKey": "equipping-agents-for-the-real-world-with-agent-skills"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-effective-context-engineering-for-ai-agents",
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "canonicalUrl": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "pageKey": "effective-context-engineering-for-ai-agents"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-a-postmortem-of-three-recent-issues",
+          "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+          "canonicalUrl": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
+          "pageKey": "a-postmortem-of-three-recent-issues"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-writing-tools-for-agents",
+          "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+          "canonicalUrl": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+          "pageKey": "writing-tools-for-agents"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-desktop-extensions",
+          "url": "https://www.anthropic.com/engineering/desktop-extensions",
+          "canonicalUrl": "https://www.anthropic.com/engineering/desktop-extensions",
+          "pageKey": "desktop-extensions"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-multi-agent-research-system",
+          "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+          "canonicalUrl": "https://www.anthropic.com/engineering/multi-agent-research-system",
+          "pageKey": "multi-agent-research-system"
+        },
+        {
+          "reason": "existing",
+          "sourceId": "anthropic-engineering",
+          "articleId": "anthropic-engineering-claude-code-best-practices",
+          "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+          "canonicalUrl": "https://www.anthropic.com/engineering/claude-code-best-practices",
+          "pageKey": "claude-code-best-practices"
         }
       ]
     }

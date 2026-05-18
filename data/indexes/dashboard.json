@@ -1,25 +1,25 @@
 {
   "schemaVersion": "dashboard.v1",
-  "updatedAt": "2026-05-06T05:34:49.014Z",
+  "updatedAt": "2026-05-18T19:48:31.088Z",
   "latestRun": {
-    "crawlStartedAt": "2026-05-06T05:24:34.545Z",
-    "crawlFinishedAt": "2026-05-06T05:24:35.253Z",
-    "processStartedAt": "2026-05-06T05:24:36.028Z",
-    "processFinishedAt": "2026-05-06T05:34:48.408Z"
+    "crawlStartedAt": "2026-05-18T19:19:38.457Z",
+    "crawlFinishedAt": "2026-05-18T19:19:46.632Z",
+    "processStartedAt": "2026-05-18T19:47:29.048Z",
+    "processFinishedAt": "2026-05-18T19:48:22.455Z"
   },
   "pipelineHealth": {
     "tokenRiskLevel": "low",
-    "pendingCount": 39,
+    "pendingCount": 40,
     "failedCount": 0,
-    "publishedCount": 2
+    "publishedCount": 7
   },
   "crawlMetrics": {
-    "discovered": 1,
-    "fetched": 0,
-    "skippedExisting": 1,
+    "discovered": 803,
+    "fetched": 5,
+    "skippedExisting": 21,
     "skippedSameChecksum": 0,
-    "enqueuedPending": 0,
-    "duplicateRate": 1
+    "enqueuedPending": 5,
+    "duplicateRate": 0.0262
   },
   "processMetrics": {
     "processedCount": 1,
@@ -30,7 +30,7 @@
   "sourceBreakdown": [
     {
       "sourceId": "anthropic-engineering",
-      "pendingCount": 18,
+      "pendingCount": 19,
       "failedCount": 0,
       "publishedCount": 2
     },
@@ -38,7 +38,7 @@
       "sourceId": "hugging-face-blog",
       "pendingCount": 20,
       "failedCount": 0,
-      "publishedCount": 0
+      "publishedCount": 5
     },
     {
       "sourceId": "openai-news",

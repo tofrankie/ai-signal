@@ -1,0 +1,62 @@
+{
+  "id": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+  "schemaVersion": "article-meta.v1",
+  "source": {
+    "vendor": "Hugging Face",
+    "channel": "Blog",
+    "sourceType": "developer_blog",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2",
+    "canonicalUrl": "https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2",
+    "titleOriginal": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "titleZh": "Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "publishedAt": "2026-05-14T18:55:01.000Z",
+    "fetchedAt": "2026-05-18T19:21:20.750Z",
+    "checksum": "9f9454fc831ff2d00368e7de"
+  },
+  "classification": {
+    "primaryTopic": "open-source",
+    "secondaryTopics": [
+      "models",
+      "agents",
+      "ai-engineering"
+    ],
+    "contentType": "product_strategy",
+    "audience": [
+      "product",
+      "industry"
+    ],
+    "sourceNature": "vendor_announcement"
+  },
+  "scores": {
+    "importance": 7,
+    "developerValue": 7,
+    "industryValue": 7,
+    "workflowValue": 8,
+    "lifeValue": 3,
+    "novelty": 7.4,
+    "actionability": 8.2,
+    "evidenceLevel": "medium",
+    "marketingLevel": "low",
+    "recommendedDepth": "read"
+  },
+  "assets": {
+    "translationEnUsMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.en-US.md",
+    "translationZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.zh-CN.md",
+    "analysisEnUsMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/analysis.en-US.md",
+    "analysisZhMarkdown": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/analysis.zh-CN.md",
+    "knowledgeCardZhJson": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/knowledge-card.zh-CN.json",
+    "metaJson": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/meta.json",
+    "sourceAsset": {
+      "locale": "en-US",
+      "path": "articles/hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3/translation.en-US.md"
+    }
+  },
+  "summary": {
+    "oneLineTakeawayZh": "来自 Hugging Face Blog 的更新强调：Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality",
+    "oneLineTakeawayEn": "Hugging Face Blog update highlights: Granite Embedding Multilingual R2: Open Apache 2.0 Multilingual Embeddings with 32K Context — Best Sub-100M Retrieval Quality"
+  },
+  "quality": {
+    "passed": true,
+    "notes": []
+  }
+}

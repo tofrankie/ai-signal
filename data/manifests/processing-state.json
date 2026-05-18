@@ -1,6 +1,6 @@
 {
   "schemaVersion": "processing-state.v1",
-  "updatedAt": "2026-05-06T18:30:48.875Z",
+  "updatedAt": "2026-05-18T19:48:22.454Z",
   "articles": {
     "anthropic-engineering:https://www.anthropic.com/engineering/april-23-postmortem": {
       "articleId": "anthropic-engineering-april-23-postmortem",
@@ -309,6 +309,76 @@
       "canonicalUrl": "https://www.anthropic.com/engineering/agent-workflow-example",
       "contentChecksum": "b78961a31234b6fecc3b79ce",
       "status": "pending"
+    },
+    "hugging-face-blog:https://huggingface.co/blog/nvidia/cosmos-fine-tuning-for-robot-video-generation": {
+      "articleId": "hugging-face-blog-fine-tuning-nvidia-cosmos-predict-2-5-with-lora-dora-for-robot-video-generation",
+      "sourceId": "hugging-face-blog",
+      "canonicalUrl": "https://huggingface.co/blog/nvidia/cosmos-fine-tuning-for-robot-video-generation",
+      "contentChecksum": "7c243ec699f5a864909dfbfd",
+      "status": "published",
+      "translatedAt": "2026-05-18T19:43:55.979Z",
+      "analyzedAt": "2026-05-18T19:43:55.979Z",
+      "classifiedAt": "2026-05-18T19:43:55.979Z",
+      "indexedAt": "2026-05-18T19:43:55.979Z",
+      "translationChecksum": "7c243ec699f5a864909dfbfd",
+      "analysisChecksum": "7c243ec699f5a864909dfbfd",
+      "knowledgeCardChecksum": "7c243ec699f5a864909dfbfd"
+    },
+    "hugging-face-blog:https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers": {
+      "articleId": "hugging-face-blog-paddleocr-3-5-running-ocr-and-document-parsing-tasks-with-a-transformers-backend",
+      "sourceId": "hugging-face-blog",
+      "canonicalUrl": "https://huggingface.co/blog/PaddlePaddle/paddleocr-transformers",
+      "contentChecksum": "b868f18743a5f17912eb78fd",
+      "status": "published",
+      "translatedAt": "2026-05-18T19:44:45.614Z",
+      "analyzedAt": "2026-05-18T19:44:45.614Z",
+      "classifiedAt": "2026-05-18T19:44:45.614Z",
+      "indexedAt": "2026-05-18T19:44:45.614Z",
+      "translationChecksum": "b868f18743a5f17912eb78fd",
+      "analysisChecksum": "b868f18743a5f17912eb78fd",
+      "knowledgeCardChecksum": "b868f18743a5f17912eb78fd"
+    },
+    "hugging-face-blog:https://huggingface.co/blog/ibm-research/open-agent-leaderboard": {
+      "articleId": "hugging-face-blog-the-open-agent-leaderboard",
+      "sourceId": "hugging-face-blog",
+      "canonicalUrl": "https://huggingface.co/blog/ibm-research/open-agent-leaderboard",
+      "contentChecksum": "7e43303e4d4edc4e75101fa9",
+      "status": "published",
+      "translatedAt": "2026-05-18T19:45:37.766Z",
+      "analyzedAt": "2026-05-18T19:45:37.766Z",
+      "classifiedAt": "2026-05-18T19:45:37.766Z",
+      "indexedAt": "2026-05-18T19:45:37.766Z",
+      "translationChecksum": "7e43303e4d4edc4e75101fa9",
+      "analysisChecksum": "7e43303e4d4edc4e75101fa9",
+      "knowledgeCardChecksum": "7e43303e4d4edc4e75101fa9"
+    },
+    "hugging-face-blog:https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2": {
+      "articleId": "hugging-face-blog-granite-embedding-multilingual-r2-open-apache-2-0-multilingual-embeddings-with-3",
+      "sourceId": "hugging-face-blog",
+      "canonicalUrl": "https://huggingface.co/blog/ibm-granite/granite-embedding-multilingual-r2",
+      "contentChecksum": "9f9454fc831ff2d00368e7de",
+      "status": "published",
+      "translatedAt": "2026-05-18T19:47:10.219Z",
+      "analyzedAt": "2026-05-18T19:47:10.219Z",
+      "classifiedAt": "2026-05-18T19:47:10.219Z",
+      "indexedAt": "2026-05-18T19:47:10.219Z",
+      "translationChecksum": "9f9454fc831ff2d00368e7de",
+      "analysisChecksum": "9f9454fc831ff2d00368e7de",
+      "knowledgeCardChecksum": "9f9454fc831ff2d00368e7de"
+    },
+    "hugging-face-blog:https://huggingface.co/blog/continuous_async": {
+      "articleId": "hugging-face-blog-unlocking-asynchronicity-in-continuous-batching",
+      "sourceId": "hugging-face-blog",
+      "canonicalUrl": "https://huggingface.co/blog/continuous_async",
+      "contentChecksum": "5c6282a7ca14cab1888c7c10",
+      "status": "published",
+      "translatedAt": "2026-05-18T19:48:22.440Z",
+      "analyzedAt": "2026-05-18T19:48:22.440Z",
+      "classifiedAt": "2026-05-18T19:48:22.440Z",
+      "indexedAt": "2026-05-18T19:48:22.440Z",
+      "translationChecksum": "5c6282a7ca14cab1888c7c10",
+      "analysisChecksum": "5c6282a7ca14cab1888c7c10",
+      "knowledgeCardChecksum": "5c6282a7ca14cab1888c7c10"
     }
   }
 }
